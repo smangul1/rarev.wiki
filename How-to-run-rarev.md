@@ -5,8 +5,10 @@ ls *sra | awk -F "." '{print $1}' >../samples.txt
 
 
 ```
-while read line;do /u/home/s/serghei/code2/rarev/run_rarev.sh /u/home/d/dkim/project-zarlab/SRA/data/${line}.sra ${line};done<../samples.txt 
+while read line;do /u/home/s/serghei/code2/rarev/run_rarev2.sh /u/home/d/dkim/project-zarlab/SRA/data/${line}.sra ${line};done<../samples.txt 
 ```
+
+**Make sure to use run_rarev2.sh  which uses /u/home/s/shahar/code/sratoolkit.2.8.2-1-ubuntu64/bin. Otherwise doesn't work!
 
 
 to run job array
