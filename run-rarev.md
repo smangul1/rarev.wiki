@@ -7,3 +7,14 @@ ls *sra | awk -F "." '{print $1}' >../samples.txt
 ```
 while read line;do /u/home/s/serghei/code2/rarev/run_rarev.sh /u/home/d/dkim/project-zarlab/SRA/data/${line}.sra ${line};done<../samples.txt 
 ```
+
+
+to run job array
+
+```
+ls run*sh | awk '{i+=1;print "if [ $1 == "i" ];then ./"$1" ;fi"}' > myFunc.sh
+chmod 755 *
+qsub -cwd -V -N rarev -l h_data=12G,time=12:00:00 -t 1-844:1 myFuncFastWrapper.sh
+```
+
+
