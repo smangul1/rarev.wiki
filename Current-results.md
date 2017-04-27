@@ -10,4 +10,8 @@
 # Compare to previous variants based on chr1 
 
 
-1906546
+Example of variant detected in final.freeze.variants but NOT in rarev(based on 6368 individuals)
+
+```
+1	100000291	2	21280	G:21279	A:1
+```
