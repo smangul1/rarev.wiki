@@ -7,11 +7,7 @@
 - Common ones from rarev (present >5%(318 individuasl)) = 362,182. Among those 349,577 presented in freeze varinats  
 
 
-# Compare to previous variants based on chr1 
 
 
-Example of variant detected in final.freeze.variants but NOT in rarev(based on 6368 individuals)
 
-```
-1	100000291	2	21280	G:21279	A:1
-```
+
