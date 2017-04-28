@@ -7,7 +7,7 @@
 - Common ones from rarev (present >5%(318 individuasl)) = 362,182. Among those 349,577 presented in freeze varinats  
 
 
-
+### To discuss: Squeezing the maximum information from NGS data 
 
 
 
