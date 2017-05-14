@@ -6,6 +6,13 @@
 - rarev present in more than one individual - 71,558,819. Among those 1,516,084 are present in freeze.variants
 - Common ones from rarev (present >5%(318 individuasl)) = 362,182. Among those 349,577 presented in freeze varinats  
 
+## to do 
+1. compare 362,182 vs 349,577
+2. comapre to EXAC
+
+# May 14 
+- I have 6139 samples ready on oda cluster 
+
 
 
 
