@@ -9,9 +9,7 @@
 
 
 
-## to do 
-1. compare 362,182 vs 349,577
-2. comapre to EXAC
+
 
 
 
