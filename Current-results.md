@@ -7,9 +7,7 @@
 - Common ones from rarev (present >5%(318 individuasl)) = 362,182. Among those 349,577 presented in freeze varinats  
 
 
-### To discuss
-- Squeezing the maximum information from NGS data 
-- How important is to snow that the variants is not a unique to you study/sample not was also found in other individuals?
+
 
 ## to do 
 1. compare 362,182 vs 349,577
