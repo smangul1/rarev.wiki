@@ -45,6 +45,15 @@ https://books.google.com/books?id=yYFgCgAAQBAJ&pg=PA232&lpg=PA232&dq=hypergeomet
 
 - Identify genes with low rates of variants – is this the same set of genes found in Exac?
 
+###ENSEMBL 
+
+- get gene names and corresponding transcripts
+```
+awk -F "gene_name" '{print $2}' Homo_sapiens.GRCh38.79.gtf | awk -F ";" '{print $1}' | sed 's/\"//g' >t1
+```
+
+
+
 ### EXAC
 
 /u/home/s/serghei/project/CONVERGE/exac_2015/ExAC.r0.3.1.sites.vep_vPerG.txt
