@@ -5,6 +5,11 @@
 - get gene names and corresponding transcripts
 ```
 awk -F "gene_name" '{print $2}' Homo_sapiens.GRCh38.79.gtf | awk -F ";" '{print $1}' | sed 's/\"//g' >t1
+awk -F "transcript_id" '{print $2}' Homo_sapiens.GRCh38.79.gtf | awk -F ";" '{print $1}' | sed 's/\"//g' >t2
+paste t1 t2 >Homo_sapiens.GRCh38.79_geneName_transcriptID.txt
+awk '{if ($2!="") print }' Homo_sapiens.GRCh38.79_geneName_transcriptID.txt >Homo_sapiens.GRCh38.79_geneName_transcriptID.txt2 
+mv Homo_sapiens.GRCh38.79_geneName_transcriptID.txt2 Homo_sapiens.GRCh38.79_geneName_transcriptID.txt
+--> Homo_sapiens.GRCh38.79_geneName_transcriptID.txt : DDX11L1         ENST00000456328
 ```
 
 
