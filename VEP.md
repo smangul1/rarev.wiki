@@ -1,5 +1,9 @@
 # Process vep
 
+```
+python /u/home/s/serghei/code/rarev/analysis/vep/vep2category.py chr1.positions_splitbc.FREQ.singleton.vep chr1.positions_splitbc.FREQ.singleton.vep2
+```
+
 
 ```
 
