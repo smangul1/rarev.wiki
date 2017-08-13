@@ -9,9 +9,16 @@ awk -F "transcript_id" '{print $2}' Homo_sapiens.GRCh38.79.gtf | awk -F ";" '{pr
 paste t1 t2 >Homo_sapiens.GRCh38.79_geneName_transcriptID.txt
 awk '{if ($2!="") print }' Homo_sapiens.GRCh38.79_geneName_transcriptID.txt >Homo_sapiens.GRCh38.79_geneName_transcriptID.txt2 
 mv Homo_sapiens.GRCh38.79_geneName_transcriptID.txt2 Homo_sapiens.GRCh38.79_geneName_transcriptID.txt
---> Homo_sapiens.GRCh38.79_geneName_transcriptID.txt : DDX11L1         ENST00000456328
+--> 59074 genes, 2655313 transcripts
+--> /u/home/s/serghei/project/Homo_sapiens/Ensembl/Homo_sapiens.GRCh38.79_geneName_transcriptID.txt : DDX11L1         ENST00000456328
 ```
 
+## CONVERGE
+
+```
+awk -F ";" '{print $3}' chr1_vep2.txt | sort | uniq -c >chr1_vep2_VperG.txt
+
+```
 
 - Identify genes with low rates of variants – is this the same set of genes found in Exac?
 
