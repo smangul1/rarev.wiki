@@ -1,18 +1,14 @@
-
-
-
-
 # Number of variants per gene
 
-- Identify genes with low rates of variants – is this the same set of genes found in Exac?
-
-###ENSEMBL 
+## ENSEMBL 
 
 - get gene names and corresponding transcripts
 ```
 awk -F "gene_name" '{print $2}' Homo_sapiens.GRCh38.79.gtf | awk -F ";" '{print $1}' | sed 's/\"//g' >t1
 ```
 
+
+- Identify genes with low rates of variants – is this the same set of genes found in Exac?
 
 
 ### EXAC
