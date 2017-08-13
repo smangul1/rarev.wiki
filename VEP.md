@@ -4,6 +4,7 @@
 ```
 
 cat *vep2 >/u/home/s/serghei/project/CONVERGE_rare_variants/results_11257/chr1/vep/chr1_vep2.txt
+cat *vep >/u/home/s/serghei/project/CONVERGE_rare_variants/results_11257/chr1/vep/chr1_vep.txt
 ```
 
 
