@@ -43,6 +43,8 @@ https://books.google.com/books?id=yYFgCgAAQBAJ&pg=PA232&lpg=PA232&dq=hypergeomet
 
 # Number of variants per gene
 
+- Identify genes with low rates of variants – is this the same set of genes found in Exac?
+
 ### EXAC
 
 /u/home/s/serghei/project/CONVERGE/exac_2015/ExAC.r0.3.1.sites.vep_vPerG.txt
