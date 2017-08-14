@@ -9,6 +9,7 @@ awk -F "transcript_id" '{print $2}' Homo_sapiens.GRCh38.79.gtf | awk -F ";" '{pr
 paste t1 t2 >Homo_sapiens.GRCh38.79_geneName_transcriptID.txt
 awk '{if ($2!="") print }' Homo_sapiens.GRCh38.79_geneName_transcriptID.txt >Homo_sapiens.GRCh38.79_geneName_transcriptID.txt2 
 mv Homo_sapiens.GRCh38.79_geneName_transcriptID.txt2 Homo_sapiens.GRCh38.79_geneName_transcriptID.txt
+awk '{print $1","$2}' Homo_sapiens.GRCh38.79_geneName_transcriptID.txt >Homo_sapiens.GRCh38.79_geneName_transcriptID.txt2 
 sort Homo_sapiens.GRCh38.79_geneName_transcriptID.txt | uniq >Homo_sapiens.GRCh38.79_geneName_transcriptID.txt2
 --> 59074 genes, 213,622 transcripts
 --> /u/home/s/serghei/project/Homo_sapiens/Ensembl/Homo_sapiens.GRCh38.79_geneName_transcriptID.txt : DDX11L1         ENST00000456328
