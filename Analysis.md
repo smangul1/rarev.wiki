@@ -32,9 +32,11 @@ python /u/home/s/serghei/code/rarev/analysis/vep/vep2genes.py chr1_vep2_VperG.tx
 ```
 
 ## Compare
-
 - Identify genes with low rates of variants – is this the same set of genes found in Exac?
 
+```
+python ~/code/rarev/analysis/vep/compare_geneList.py chr1_vep2_VperG_summary.txt  ~/project/CONVERGE/exac_2015/ExAC.r0.3.1.sites.vep_vPerG.txt chr1_exac_vs_converge_VperG.txt
+```
 
 ### EXAC
 
