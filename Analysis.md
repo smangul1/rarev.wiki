@@ -9,7 +9,8 @@ awk -F "transcript_id" '{print $2}' Homo_sapiens.GRCh38.79.gtf | awk -F ";" '{pr
 paste t1 t2 >Homo_sapiens.GRCh38.79_geneName_transcriptID.txt
 awk '{if ($2!="") print }' Homo_sapiens.GRCh38.79_geneName_transcriptID.txt >Homo_sapiens.GRCh38.79_geneName_transcriptID.txt2 
 mv Homo_sapiens.GRCh38.79_geneName_transcriptID.txt2 Homo_sapiens.GRCh38.79_geneName_transcriptID.txt
---> 59074 genes, 2655313 transcripts
+sort Homo_sapiens.GRCh38.79_geneName_transcriptID.txt | uniq >Homo_sapiens.GRCh38.79_geneName_transcriptID.txt2
+--> 59074 genes, 213,622 transcripts
 --> /u/home/s/serghei/project/Homo_sapiens/Ensembl/Homo_sapiens.GRCh38.79_geneName_transcriptID.txt : DDX11L1         ENST00000456328
 ```
 
@@ -17,8 +18,17 @@ mv Homo_sapiens.GRCh38.79_geneName_transcriptID.txt2 Homo_sapiens.GRCh38.79_gene
 
 ```
 awk -F ";" '{print $3}' chr1_vep2.txt | sort | uniq -c >chr1_vep2_VperG.txt
+/u/home/s/serghei/project/CONVERGE_rare_variants/results_11257/chr1/vep
+7294 chr1_vep2_VperG.txt - gene with at least one variant 
+awk '{print $1","$2}' chr1_vep2_VperG.txt >chr1_vep2_VperG.txt2
+mv chr1_vep2_VperG.txt2 chr1_vep2_VperG.txt
+```
+- From transcripts to genes
 
 ```
+```
+
+## Compare
 
 - Identify genes with low rates of variants – is this the same set of genes found in Exac?
 
