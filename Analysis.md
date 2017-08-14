@@ -24,9 +24,11 @@ awk -F ";" '{print $3}' chr1_vep2.txt | sort | uniq -c >chr1_vep2_VperG.txt
 awk '{print $1","$2}' chr1_vep2_VperG.txt >chr1_vep2_VperG.txt2
 mv chr1_vep2_VperG.txt2 chr1_vep2_VperG.txt
 ```
-- From transcripts to genes
+- From transcripts to genes. Some genes are not part of gtf. Need to download new gtf. For example ENST00000631494/MEMSAT3
+
 
 ```
+python /u/home/s/serghei/code/rarev/analysis/vep/vep2genes.py chr1_vep2_VperG.txt chr1_vep2_VperG_summary.txt
 ```
 
 ## Compare
