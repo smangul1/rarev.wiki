@@ -15,6 +15,13 @@ sort Homo_sapiens.GRCh38.79_geneName_transcriptID.txt | uniq >Homo_sapiens.GRCh3
 --> /u/home/s/serghei/project/Homo_sapiens/Ensembl/Homo_sapiens.GRCh38.79_geneName_transcriptID.txt : DDX11L1         ENST00000456328
 ```
 
+```
+genes chr1
+awk '{if ($1==1) print }' Homo_sapiens.GRCh38.79.gtf | awk -F "gene_name" '{print $2}' | awk -F ";" '{print $1}' | sed 's/\"//g' | sort | uniq >Homo_sapiens.GRCh38.79_geneName_chr1.txt
+```
+
+
+
 ## CONVERGE
 
 ```
